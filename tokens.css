@@ -1,0 +1,34 @@
+@font-face {
+  font-family: Manrope;
+  src: local("Manrope"), local("Manrope Regular");
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Manrope Web";
+  src: url("https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggexSg.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+}
+html[data-hosted-type] { --sans: Manrope, "Manrope Web", "Helvetica Neue", Arial, sans-serif; }
+:root {
+  color-scheme: light;
+  --paper: #e4e5e0;
+  --base: #edeee9;
+  --wash: #e3e4df;
+  --ink: #141414;
+  --body: #3a3a38;
+  --muted: #545651;
+  --line: rgba(20,20,20,.25);
+  --seal: #923348;
+  --pink: #e8a5b2;
+  --blush: #f6dad9;
+  --sans: Manrope, "Helvetica Neue", Arial, sans-serif;
+  --gutter: clamp(24px, 5.6vw, 110px);
+  --width: 1740px;
+  --section: clamp(70px, 8.5vw, 145px);
+  --ease: cubic-bezier(.18,.72,.25,1);
+}
+

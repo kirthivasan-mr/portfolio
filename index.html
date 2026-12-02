@@ -1,635 +1,180 @@
-<!DOCTYPE html>
+
+<!doctype html>
 <html lang="en">
-<head>    
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover">
-    <meta name="description" content="Kirthivasan M R - Full Stack Developer Portfolio. Experienced in modern web technologies, creating seamless user experiences with cutting-edge solutions.">
-    <meta name="keywords" content="Full Stack Developer, Web Developer, Portfolio, JavaScript, React, Node.js, Modern Web Development">
-    <meta name="author" content="Kirthivasan M R">
-    <title>Kirthivasan M R - Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700;800;900&family=Cinzel:wght@400;500;600;700;800;900&family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <!-- Spline 3D Viewer -->
-    
-    <!-- Favicon -->
-    <link rel="icon" type="image/ico" href="assets/favicon/favicon.ico">
-    <link rel="icon" type="image/svg+xml" href="assets/favicon/favicon.svg">
-    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="96x96" href="assets/favicon/favicon-96x96.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-icon-180x180.png">
-    <link rel="android-chrome" sizes="192x192" href="assets/favicon/android-icon-192x192.png">
-    <link rel="manifest" href="assets/favicon/manifest.json">
-    <meta name="theme-color" content="#0a0a0a">
-    
-    <!-- Lenis Smooth Scroll -->
-    <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
-    
-    <!-- GSAP Animation Library (Latest) -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>An engineer’s field notes | Kirthivasan M R</title>
+  <meta name="description" content="Kirthivasan M R’s engineering portfolio in Chennai. Explore field notes on backend systems, computer vision, interfaces and embedded electronics.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta name="theme-color" content="#e4e5e0">
+  <script>if (location.protocol === 'https:') document.documentElement.dataset.hostedType = '';</script>
+  <link rel="canonical" href="https://kirthivasan.me/en/">
+  <link rel="alternate" hreflang="en" href="https://kirthivasan.me/en/"><link rel="alternate" hreflang="x-default" href="https://kirthivasan.me/en/">
+  <meta property="og:type" content="website"><meta property="og:locale" content="en_IN">
+  <meta property="og:site_name" content="Kirthivasan M R"><meta property="og:title" content="An engineer’s field notes | Kirthivasan M R">
+  <meta property="og:description" content="Kirthivasan M R’s engineering portfolio in Chennai. Explore field notes on backend systems, computer vision, interfaces and embedded electronics."><meta property="og:url" content="https://kirthivasan.me/en/">
+  <meta property="og:image" content="https://kirthivasan.me/assets/social/home.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="An engineer’s field notes — Kirthivasan M R">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="assets/seal.svg">
+  <link rel="preload" as="image" href="assets/sumi/ridge.webp" fetchpriority="high">
+  <link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="assets/sumi/masks.css"><link rel="stylesheet" href="style.css?v=26e608ef81d3">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "jobTitle": "Engineering student", "name": "Kirthivasan M R", "sameAs": ["https://github.com/kirthivasanr", "https://www.linkedin.com/in/kirthivasan-m-r-2b7a6932a/", "https://www.instagram.com/kirthivasan.__/"], "url": "https://kirthivasan.me/en/profile/"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "inLanguage": "en", "name": "Kirthivasan M R", "url": "https://kirthivasan.me/en/"}</script>
+  <script src="script.js" defer></script>
+  <script src="assets/sumi/motion.js?v=d2f355bc134c" defer></script>
 </head>
-<body>
-    <!-- Scroll Progress Bar -->
-    <div class="scroll-progress" id="scroll-progress"></div>
+<body id="top" data-page="home">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="shell header-row">
+    <a class="brand" href="en/" aria-label="Kirthivasan M R, home"><img src="assets/seal.svg" width="34" height="36" alt=""><span>Kirthivasan M R</span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#top" aria-current="page">Home</a><a href="en/portfolio/">Work</a><a href="en/profile/">Profile</a><a href="en/skills/">Skills</a>
+    </nav>
+    <div class="head-end">
+    <a class="header-contact" href="en/contact/">Contact <svg class="icon i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
+    <details class="mobile-menu"><summary aria-label="Navigation menu"><span></span><span></span></summary>
+      <nav aria-label="Mobile navigation"><a href="#top" aria-current="page">Home <svg class="icon i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 18 6M6 6h12v12"/></svg></a><a href="en/portfolio/">Work <svg class="icon i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 18 6M6 6h12v12"/></svg></a><a href="en/profile/">Profile <svg class="icon i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 18 6M6 6h12v12"/></svg></a><a href="en/skills/">Skills <svg class="icon i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 18 6M6 6h12v12"/></svg></a><a href="en/contact/">Contact <svg class="icon i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 18 6M6 6h12v12"/></svg></a></nav>
+    </details></div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<section class="sumi-hero" aria-labelledby="hero-title">
+  <div class="hero-sky" aria-hidden="true"></div>
+  <div class="monogram" aria-hidden="true">K<span>.</span>M<span>.</span>R</div>
+  <img class="hero-ridge" src="assets/sumi/ridge.webp" width="2000" height="840" alt="" fetchpriority="high">
+  <img class="hero-pine" src="assets/sumi/pine.webp" alt="">
+  <div class="hero-mist" aria-hidden="true"></div>
+  <img class="hero-maple" src="assets/sumi/maple.webp" alt="">
+  <canvas class="hero-air" aria-hidden="true"></canvas>
+  <div class="skill-bough">
+    <img class="bough-ink" src="assets/sumi/hanger.webp" alt="">
+    <div class="hanger hanger-1"><a class="washi-tag" href="en/skills/backend-engineering/" aria-label="Explore backend engineering"><span>Backend engineering</span><i aria-hidden="true"></i></a></div><div class="hanger hanger-2"><a class="washi-tag" href="en/skills/computer-vision/" aria-label="Explore computer vision"><span>Computer vision</span><i aria-hidden="true"></i></a></div><div class="hanger hanger-3"><a class="washi-tag" href="en/skills/interface-development/" aria-label="Explore interface development"><span>Interface development</span><i aria-hidden="true"></i></a></div><div class="hanger hanger-4"><a class="washi-tag" href="en/skills/embedded-systems/" aria-label="Explore embedded systems"><span>Embedded systems</span><i aria-hidden="true"></i></a></div>
+  </div>
+  <div class="shell hero-copy">
+    <p class="eyebrow"><i></i> Electronics &amp; software engineering</p>
+    <h1 id="hero-title">Where code meets<br>the physical world<span class="ink-stop">.</span></h1>
+    <p class="hero-intro">I'm Kirthivasan M R, an engineering student in Chennai. I build software and electronics, from wildlife monitoring to sensors on a workbench.</p>
+    <a class="ticket" href="en/contact/"><span>Let&#39;s talk</span><span class="ticket-end" aria-hidden="true"><svg class="icon i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 18 6M6 6h12v12"/></svg></span><span class="ticket-wipe" aria-hidden="true"><span>Let&#39;s talk</span><span class="ticket-end"><svg class="icon i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 18 6M6 6h12v12"/></svg></span></span></a>
+  </div>
+</section>
+<section class="works" id="work" aria-labelledby="work-title">
+  <div class="work-overture">
+    <div class="reading-width work-intro"><h2 id="work-title">Work<span class="ink-stop">.</span></h2><p>Three projects from my desk and workbench. Each follows a question through to a working piece of software or hardware.</p></div>
+    <div class="ink-horizon" aria-hidden="true"><span lang="ja">作品</span></div>
+    <img class="intro-blossom" loading="lazy" src="assets/sumi/blossoms.webp" alt="">
+  </div>
+  <div class="project-scroll">
+    <div class="project-scene">
+      <div class="flowering-bough" aria-hidden="true"><img loading="lazy" src="assets/sumi/winter-bough.webp" alt=""><img class="full-bloom" loading="lazy" src="assets/sumi/crossing.webp" alt=""></div>
+      <canvas class="branch-life" aria-hidden="true"></canvas>
+      <div class="shell card-position"><article class="paper-card">
+  <span class="rule top" aria-hidden="true"></span><span class="rule bottom" aria-hidden="true"></span><span class="rule left" aria-hidden="true"></span><span class="rule right" aria-hidden="true"></span>
+  <a class="card-link" href="en/portfolio/invadr/">
+    <div class="preview-art study-invadr">
+  <div class="preview-mountains" aria-hidden="true"></div>
+  <div class="laptop"><div class="laptop-display"><img loading="lazy" decoding="async" src="assets/studies/invadr/cover.webp" alt="Three Invadr screens showing sightings, the admin photo feed and a mapped boar report." width="720" height="405"></div><div class="laptop-base" aria-hidden="true"></div></div>
+</div>
+    <div class="card-copy">
+      <p class="card-meta"><span aria-hidden="true"><svg class="icon i-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20c6-8 10-11 15-15m0 0c1 7-2 14-9 14a6 6 0 0 1-5-4c1-6 7-8 14-10Z"/></svg></span><span>Wildlife monitoring · NXTGEN Hackathon</span></p>
+      <h3>Invadr</h3><p class="card-description">Computer vision for wildlife sightings at the edge of settlements.</p>
+      <ul class="taglist"><li>Python</li><li>FastAPI</li><li>React Native</li></ul>
+    </div>
+    <div class="card-action">Project story <svg class="icon i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 18 6M6 6h12v12"/></svg></div>
+  </a>
+</article></div>
+    </div>
+  
+    <div class="project-scene reverse">
+      <div class="flowering-bough" aria-hidden="true"><img loading="lazy" src="assets/sumi/winter-bough.webp" alt=""><img class="full-bloom" loading="lazy" src="assets/sumi/crossing.webp" alt=""></div>
+      <canvas class="branch-life" aria-hidden="true"></canvas>
+      <div class="shell card-position"><article class="paper-card">
+  <span class="rule top" aria-hidden="true"></span><span class="rule bottom" aria-hidden="true"></span><span class="rule left" aria-hidden="true"></span><span class="rule right" aria-hidden="true"></span>
+  <a class="card-link" href="en/portfolio/rightspath/">
+    <div class="preview-art study-rightspath">
+  <div class="preview-mountains" aria-hidden="true"></div>
+  <div class="laptop"><div class="laptop-display"><img loading="lazy" decoding="async" src="assets/studies/rightspath/cover.webp" alt="RightsPath home with a language selector and voice and text guidance options." width="720" height="405"></div><div class="laptop-base" aria-hidden="true"></div></div>
+</div>
+    <div class="card-copy">
+      <p class="card-meta"><span aria-hidden="true"><svg class="icon i-voice" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4m4-7v10m4-14v18m4-14v10m4-7v4"/></svg></span><span>Public services</span></p>
+      <h3>RightsPath</h3><p class="card-description">Voice-enabled legal and welfare guidance in three languages.</p>
+      <ul class="taglist"><li>Flask</li><li>RAG</li><li>LLM</li></ul>
+    </div>
+    <div class="card-action">Project story <svg class="icon i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 18 6M6 6h12v12"/></svg></div>
+  </a>
+</article></div>
+    </div>
+  
+    <div class="project-scene">
+      <div class="flowering-bough" aria-hidden="true"><img loading="lazy" src="assets/sumi/winter-bough.webp" alt=""><img class="full-bloom" loading="lazy" src="assets/sumi/crossing.webp" alt=""></div>
+      <canvas class="branch-life" aria-hidden="true"></canvas>
+      <div class="shell card-position"><article class="paper-card">
+  <span class="rule top" aria-hidden="true"></span><span class="rule bottom" aria-hidden="true"></span><span class="rule left" aria-hidden="true"></span><span class="rule right" aria-hidden="true"></span>
+  <a class="card-link" href="en/portfolio/obstacle-detector/">
+    <div class="preview-art study-obstacle-detector">
+  <div class="preview-mountains" aria-hidden="true"></div>
+  <div class="laptop"><div class="laptop-display"><img loading="lazy" decoding="async" src="assets/studies/obstacle-detector/cover.webp" alt="Arduino prototype with an ultrasonic sensor, jumper wires, LED and buzzer." width="720" height="405"></div><div class="laptop-base" aria-hidden="true"></div></div>
+</div>
+    <div class="card-copy">
+      <p class="card-meta"><span aria-hidden="true"><svg class="icon i-sensor" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 7h8v10H8zM5 9h3m-3 4h3m8-4h3m-3 4h3M10 4v3m4-3v3m-4 10v3m4-3v3"/></svg></span><span>Embedded systems</span></p>
+      <h3>Obstacle Detector</h3><p class="card-description">An ultrasonic distance sensor with light and sound feedback.</p>
+      <ul class="taglist"><li>Arduino</li><li>C++</li><li>Ultrasonic sensor</li></ul>
+    </div>
+    <div class="card-action">Project story <svg class="icon i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 18 6M6 6h12v12"/></svg></div>
+  </a>
+</article></div>
+    </div>
+  </div>
+  <div class="archive-link"><a class="ticket" href="en/portfolio/"><span>All work</span><span class="ticket-end" aria-hidden="true"><svg class="icon i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 18 6M6 6h12v12"/></svg></span><span class="ticket-wipe" aria-hidden="true"><span>All work</span><span class="ticket-end"><svg class="icon i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 18 6M6 6h12v12"/></svg></span></span></a></div>
+</section>
+<section class="capabilities" id="skills" aria-labelledby="skills-title">
+  <div class="reading-width capabilities-grid">
+    <div class="method"><p class="eyebrow"><i></i> Skills &amp; process</p><h2 id="skills-title">From a question<br>to a working build<span class="ink-stop">.</span></h2>
+      <p>I like to make one small part work early. It gives the next decision something to rest on.</p>
+      <canvas class="water-ripple" aria-hidden="true"></canvas>
+      <ul class="process-stages"><li>Meeting</li><li>Prototype</li><li>Build</li></ul>
+    </div>
+    <div class="skill-stack">
+      <article><h3>Backend engineering</h3><p>I build the part of an application that handles data and answers requests. I start by following one action all the way from input to response.</p><a class="text-link" href="en/skills/backend-engineering/">More about backend engineering <svg class="icon i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 18 6M6 6h12v12"/></svg></a></article>
     
-    <div class="glowing-ball"></div>
-    <div class="top-right-controls">
-        <div class="controls-container">
-            <a href="assets/Resume.pdf" target="_blank" class="control-btn download-btn" aria-label="View Resume">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zM11 10V7h2v3h3l-4 4-4-4h3z"/>
-                    <path d="M17 17H7c-.55 0-1-.45-1-1s.45-1 1-1h10c.55 0 1 .45 1 1s-.45 1-1 1z"/>
-                </svg>
-                <div class="tooltip">View Resume</div>
-            </a>
-            <div class="theme-switcher">
-                <input type="checkbox" id="theme-toggle" class="theme-toggle-checkbox" aria-label="Toggle theme">
-                <label for="theme-toggle" class="theme-toggle-label">
-                    <svg class="sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M12 7c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zM2 13h2c.55 0 1-.45 1-1s-.45-1-1-1H2c-.55 0-1 .45-1 1s.45 1 1 1zm18 0h2c.55 0 1-.45 1-1s-.45-1-1-1h-2c-.55 0-1 .45-1 1s.45 1 1 1zM11 2v2c0 .55.45 1 1 1s1-.45 1-1V2c0-.55-.45-1-1-1s-1 .45-1 1zm0 18v2c0 .55.45 1 1 1s1-.45 1-1v-2c0-.55-.45-1-1-1s-1 .45-1 1zM5.99 4.58a.996.996 0 0 0-1.41 0 .996.996 0 0 0 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0s.39-1.03 0-1.41L5.99 4.58zm12.37 12.37a.996.996 0 0 0-1.41 0 .996.996 0 0 0 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0a.996.996 0 0 0 0-1.41l-1.06-1.06zm1.06-10.96a.996.996 0 0 0 0-1.41.996.996 0 0 0-1.41 0l-1.06 1.06c-.39.39-.39 1.03 0 1.41s1.03.39 1.41 0l1.06-1.06zM7.05 18.36a.996.996 0 0 0 0-1.41.996.996 0 0 0-1.41 0l-1.06 1.06c-.39.39-.39 1.03 0 1.41s1.03.39 1.41 0l1.06-1.06z"/>
-                    </svg>
-                    <svg class="moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M12.34 2.02C6.59 1.82 2 6.42 2 12c0 5.52 4.48 10 10 10 3.71 0 6.93-2.02 8.66-5.02-7.51-.25-12.09-8.43-8.32-14.96z"/>
-                    </svg>
-                    <div class="tooltip">Toggle Dark Mode</div>
-                </label>
-            </div>
-        </div>
+      <article><h3>Computer vision</h3><p>I build prototypes that turn images into information a person can use. The work includes how an image gets captured and where the result appears.</p><a class="text-link" href="en/skills/computer-vision/">More about computer vision <svg class="icon i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 18 6M6 6h12v12"/></svg></a></article>
+    
+      <article><h3>Interface development</h3><p>I build the screens where someone asks a question, records a sighting or makes a booking. The task shapes the layout.</p><a class="text-link" href="en/skills/interface-development/">More about interface development <svg class="icon i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 18 6M6 6h12v12"/></svg></a></article>
+    
+      <article><h3>Embedded systems</h3><p>I connect software to sensors, boards and signals. A working circuit lets me see exactly where an input becomes an action.</p><a class="text-link" href="en/skills/embedded-systems/">More about embedded systems <svg class="icon i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 18 6M6 6h12v12"/></svg></a></article>
     </div>
-    <div class="container">
-        <!-- Hero Section -->
-        <section class="hero" data-scroll-section>
-            <div class="hero-bg-layer"></div>
-            <div class="hero-content" data-scroll data-scroll-speed="-2">
-                <p class="greeting" data-scroll-reveal>Hi there, I am</p>              
-                <h1 class="name" data-scroll-reveal>
-                    <span class="char-wrap">K</span><span class="char-wrap">I</span><span class="char-wrap">R</span><span class="char-wrap">T</span><span class="char-wrap">H</span><span class="char-wrap">I</span><span class="char-wrap">V</span><span class="char-wrap">A</span><span class="char-wrap">S</span><span class="char-wrap">A</span><span class="char-wrap">N</span> <span class="char-wrap">M</span> <span class="char-wrap">R</span>
-                </h1>
-                <p class="tagline" data-scroll-reveal><span id="tagline-text"></span></p>
-                <div class="npx-hint" data-scroll-reveal>
-                    <span class="npx-hint-prompt">$</span>
-                    <span class="npx-hint-cmd">npx kirthivasan</span>
-                    <span class="npx-hint-label">— try it in your terminal</span>
-                </div>
-            </div>
-            <div class="scroll-indicator">
-                <div class="scroll-indicator-mouse">
-                    <div class="scroll-indicator-wheel"></div>
-                </div>
-                <span class="scroll-indicator-text">Scroll Down</span>
-            </div>
-        </section>        
-
-    <!-- About Section -->
-    <section class="about" id="about" data-scroll-section>
-        <div class="about-content">
-            <h2 class="about-title" data-scroll-reveal data-scroll-word-reveal>Who Am I?</h2>
-            <div class="about-text">
-                <div class="about-text-content">
-                    <p class="about-detail">I’m a final year Electronics and Communication Engineering student at SRM Institute of Science and Technology, Ramapuram, focused on backend engineering and system-level problem solving. <br> <br>
-
-                    I build API-driven, database-backed applications using Python, Flask/FastAPI, SQL, and cloud-native tools, with hands-on experience designing real-world systems that handle data, scale, and reliability concerns.
-                    <br><br>
-                    My background in electronics helps me think in terms of systems, constraints, and efficiency, which I apply to backend architecture, database design, and performance optimization. I’m actively preparing for Software Development Engineer roles with a long-term focus on backend, cloud infrastructure, and system design.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-        <!-- Skills Section -->
-        <section class="skills" id="skills" data-scroll-section>
-            <div class="skills-content">
-                <h2 class="skills-title" data-scroll-reveal>My Skills</h2>
-                <div class="skills-grid">
-                    <div class="skill-card">
-                        <div class="skill-icon">
-                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 100 100"><path fill="#E44D26" d="M14.021 90.034 6 0h88.187l-8.022 89.985L50.02 100"/><path fill="#F16529" d="M50.093 92.344V7.39h36.048l-6.88 76.811"/><path fill="#EBEBEB" d="M22.383 18.4h27.71v11.036H34.488L35.51 40.74h14.584v11.01H25.397zm3.5 38.893h11.084l.778 8.823 12.348 3.306v11.521l-22.654-6.32"/><path fill="#fff" d="M77.706 18.4H50.044v11.036h26.64zm-2.018 22.34H50.044v11.035h13.612l-1.288 14.341-12.324 3.306v11.473l22.606-6.271"/></svg>
-                        </div>
-                        <h3 class="skill-name">HTML5</h3>
-                    </div>
-                    <div class="skill-card">
-                        <div class="skill-icon">
-                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 100 100"><path fill="#264DE4" d="m94.175 0-8.033 89.99L50.034 100l-36.01-9.996L6 0z"/><path fill="#2965F1" d="m79.265 84.26 6.864-76.9H50.087v84.988z"/><path fill="#EBEBEB" d="m24.396 40.74.99 11.039h24.702V40.74zm25.692-22.342h-27.68l1.003 11.038h26.676zm-.001 62.495V69.408l-.048.013-12.294-3.32-.786-8.803H25.878l1.547 17.332 22.612 6.277z"/><path fill="#fff" d="m63.642 51.779-1.281 14.316-12.312 3.323v11.484l22.63-6.272.166-1.865 2.594-29.06.27-2.965L77.7 18.398H50.05v11.038h15.555L64.599 40.74H50.05v11.04z"/></svg>
-                        </div>
-                        <h3 class="skill-name">CSS3</h3>
-                    </div>
-                    <div class="skill-card">
-                        <div class="skill-icon">
-                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 100 100"><path fill="#F7DF1E" d="M100 0H0v100h100z"/><path fill="#000" d="M67.175 78.125c2.014 3.29 4.634 5.707 9.27 5.707 3.893 0 6.38-1.946 6.38-4.635 0-3.222-2.555-4.364-6.84-6.238l-2.35-1.008c-6.781-2.89-11.286-6.508-11.286-14.159 0-7.047 5.37-12.413 13.762-12.413 5.975 0 10.27 2.08 13.365 7.524l-7.317 4.699c-1.612-2.89-3.35-4.027-6.048-4.027-2.752 0-4.497 1.746-4.497 4.027 0 2.819 1.746 3.96 5.778 5.706l2.35 1.006c7.983 3.424 12.491 6.915 12.491 14.762 0 8.46-6.646 13.096-15.571 13.096-8.727 0-14.365-4.16-17.124-9.61zm-33.196.815c1.477 2.619 2.82 4.833 6.048 4.833 3.087 0 5.035-1.208 5.035-5.905V45.916h9.397v32.08c0 9.73-5.705 14.158-14.032 14.158-7.524 0-11.881-3.894-14.097-8.583z"/></svg>
-                        </div>
-                        <h3 class="skill-name">JavaScript</h3>
-                    </div>
-                    <div class="skill-card">
-                        <div class="skill-icon">
-                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 100 100"><path fill="url(#a)" d="M49.64 0C24.254 0 25.839 11.009 25.839 11.009l.028 11.406h24.225v3.424H16.245S0 23.997 0 49.61c0 25.615 14.179 24.707 14.179 24.707h8.462V62.432s-.457-14.18 13.952-14.18H60.62s13.5.219 13.5-13.046V13.273S76.17 0 49.64 0M36.282 7.67a4.354 4.354 0 0 1 4.358 4.358 4.356 4.356 0 0 1-6.027 4.028 4.35 4.35 0 0 1-2.69-4.028 4.355 4.355 0 0 1 4.359-4.358"/><path fill="url(#b)" d="M50.36 99.48c25.387 0 23.802-11.009 23.802-11.009l-.028-11.405H49.908V73.64h33.847S100 75.485 100 49.869c0-25.615-14.179-24.706-14.179-24.706H77.36v11.886s.457 14.179-13.952 14.179H39.38s-13.5-.218-13.5 13.047v21.933S23.83 99.48 50.36 99.48m13.359-7.67a4.355 4.355 0 0 1-4.028-6.026 4.35 4.35 0 0 1 4.028-2.69 4.355 4.355 0 0 1 4.027 6.027 4.355 4.355 0 0 1-4.027 2.69"/><defs><linearGradient id="a" x1="9.61" x2="59.167" y1="8.948" y2="58.01" gradientUnits="userSpaceOnUse"><stop stop-color="#387EB8"/><stop offset="1" stop-color="#366994"/></linearGradient><linearGradient id="b" x1="40.028" x2="93.247" y1="40.453" y2="90.762" gradientUnits="userSpaceOnUse"><stop stop-color="#FFE052"/><stop offset="1" stop-color="#FFC331"/></linearGradient></defs></svg>
-                        </div>
-                        <h3 class="skill-name">Python</h3>
-                    </div>
-                    <div class="skill-card">
-                        <div class="skill-icon">
-                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 101 100"><path fill="#61DAFB" d="M50.307 58.816a8.816 8.816 0 1 0 0-17.632 8.816 8.816 0 0 0 0 17.632"/><path stroke="#61DAFB" stroke-width="5" d="M50.307 68.063c26.126 0 47.306-8.087 47.306-18.063s-21.18-18.062-47.306-18.062C24.18 31.938 3 40.024 3 50s21.18 18.063 47.307 18.063Z"/><path stroke="#61DAFB" stroke-width="5" d="M34.664 59.031C47.727 81.658 65.321 95.957 73.96 90.97c8.64-4.988 5.053-27.374-8.01-50C52.885 18.342 35.291 4.043 26.652 9.03s-5.052 27.374 8.011 50Z"/><path stroke="#61DAFB" stroke-width="5" d="M34.664 40.969c-13.063 22.626-16.65 45.012-8.01 50 8.638 4.988 26.232-9.311 39.295-31.938s16.65-45.012 8.01-50c-8.638-4.988-26.232 9.311-39.295 31.938Z"/></svg>
-                        </div>
-                        <h3 class="skill-name">React</h3>
-                    </div>
-                    <div class="skill-card">
-                        <div class="skill-icon">
-                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 100 100"><path fill="#8CC84B" d="M46.279 1.067c2.479-1.42 5.709-1.426 8.186 0 12.464 7.042 24.931 14.074 37.393 21.12 2.343 1.321 3.911 3.93 3.887 6.63v42.371c.018 2.813-1.705 5.483-4.178 6.774-12.422 7.004-24.838 14.016-37.259 21.02-2.53 1.447-5.825 1.335-8.277-.23-3.724-2.16-7.455-4.308-11.18-6.465-.76-.453-1.619-.815-2.156-1.552.475-.64 1.324-.72 2.015-1 1.554-.495 2.982-1.288 4.41-2.058.361-.247.802-.152 1.148.069 3.185 1.826 6.342 3.705 9.537 5.513.682.394 1.372-.129 1.955-.453 12.19-6.89 24.396-13.754 36.584-20.646a1.21 1.21 0 0 0 .664-1.191c.009-13.977.002-27.957.005-41.934a1.31 1.31 0 0 0-.781-1.308C75.852 20.756 63.479 13.773 51.102 6.8a1.29 1.29 0 0 0-1.458-.002c-12.378 6.975-24.749 13.964-37.126 20.935-.506.23-.845.738-.785 1.302q.002 20.966 0 41.936a1.19 1.19 0 0 0 .673 1.176c3.303 1.873 6.61 3.733 9.916 5.6 1.861 1.002 4.148 1.597 6.199.83 1.81-.65 3.08-2.497 3.045-4.42.017-13.895-.009-27.793.013-41.686-.046-.617.54-1.127 1.14-1.069 1.586-.01 3.175-.021 4.762.005.663-.015 1.119.649 1.037 1.27-.007 13.984.017 27.968-.01 41.952.003 3.726-1.528 7.781-4.975 9.605-4.247 2.2-9.496 1.733-13.691-.376-3.632-1.813-7.098-3.952-10.666-5.894C6.697 76.68 4.983 73.999 5 71.189V28.817c-.026-2.756 1.604-5.412 4.021-6.713Q27.651 11.588 46.28 1.067"/><path fill="#8CC84B" d="M57.114 30.417c5.417-.348 11.216-.206 16.091 2.462 3.774 2.046 5.867 6.338 5.933 10.53-.105.566-.696.878-1.236.84-1.572-.003-3.144.02-4.716-.011-.667.025-1.054-.59-1.138-1.179-.451-2.006-1.545-3.993-3.434-4.96-2.898-1.452-6.26-1.38-9.42-1.349-2.308.123-4.79.322-6.744 1.68-1.5 1.027-1.957 3.102-1.421 4.773.505 1.2 1.89 1.587 3.023 1.944 6.529 1.708 13.447 1.538 19.85 3.785 2.651.916 5.245 2.697 6.152 5.472 1.187 3.72.667 8.168-1.98 11.154-2.146 2.458-5.273 3.796-8.39 4.522-4.149.925-8.454.949-12.666.538-3.962-.451-8.084-1.492-11.142-4.191-2.614-2.27-3.892-5.808-3.765-9.223.03-.576.605-.978 1.157-.93 1.583-.014 3.165-.018 4.748.001.632-.045 1.101.501 1.133 1.097.292 1.912 1.01 3.918 2.678 5.051 3.216 2.075 7.253 1.933 10.936 1.991 3.052-.135 6.477-.176 8.967-2.193 1.314-1.15 1.703-3.075 1.348-4.73-.384-1.398-1.847-2.05-3.103-2.476-6.444-2.038-13.44-1.299-19.822-3.604-2.59-.916-5.096-2.647-6.092-5.309-1.389-3.767-.752-8.427 2.172-11.313 2.852-2.87 6.968-3.976 10.881-4.372"/></svg>
-                        </div>
-                        <h3 class="skill-name">Node.js</h3>
-                    </div>
-                    <div class="skill-card">
-                        <div class="skill-icon">
-                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 100 100"><path fill="#fff" d="M31.015 61.316v-21.88h1.187v3.442q.21-.23.387-.486a5.88 5.88 0 0 1 5.364-3.328c2.706-.08 4.905.92 6.197 3.328a10.7 10.7 0 0 1 .258 9.808c-1.204 2.699-4.177 4.04-7.36 3.547a5.95 5.95 0 0 1-4.751-3.134v8.7zm1.187-14.14.266 2.57c.469 2.923 2.198 4.651 4.912 4.976a5.58 5.58 0 0 0 6.132-3.547 9.52 9.52 0 0 0-.209-7.82 5.47 5.47 0 0 0-5.76-3.184 5.33 5.33 0 0 0-4.759 3.934 27 27 0 0 0-.582 3.07zm37.499 2.974a6.4 6.4 0 0 1-6.254 5.655c-4.977.25-7.312-3.054-7.683-6.867a11 11 0 0 1 .97-6.06 6.76 6.76 0 0 1 7.036-3.773 6.47 6.47 0 0 1 5.736 4.92 33 33 0 0 1 .557 3.636h-13.07c-.242 3.458 1.616 6.238 4.25 6.908 3.28.807 6.083-.614 7.101-3.733.226-.8.638-.913 1.365-.686zm-12.717-3.596h11.69c-.073-3.683-2.366-6.36-5.478-6.39-3.512-.058-6.06 2.512-6.212 6.39m15.133 3.676h1.146a4.6 4.6 0 0 0 2.698 3.96 7.05 7.05 0 0 0 6.124-.162 2.75 2.75 0 0 0 1.616-2.707 2.496 2.496 0 0 0-1.68-2.496c-1.26-.47-2.602-.728-3.886-1.14a28.5 28.5 0 0 1-3.91-1.43c-2.07-1.01-2.198-4.944.145-6.19a8.25 8.25 0 0 1 7.885-.121 4.15 4.15 0 0 1 2.101 4.234h-.982c0-.047-.09-.089-.09-.137-.121-3.133-2.755-4.113-5.582-3.838a7.1 7.1 0 0 0-2.424.735 2.42 2.42 0 0 0-1.405 2.424 2.42 2.42 0 0 0 1.616 2.278c1.234.453 2.544.744 3.821 1.099l3.086.807a3.645 3.645 0 0 1 2.504 3.288 3.89 3.89 0 0 1-2.092 4.04c-2.698 1.527-7.142 1.123-9.122-.807a5.4 5.4 0 0 1-1.566-3.837zm27.323-6.05h-1.075c0-.146-.057-.286-.073-.397a3.51 3.51 0 0 0-2.86-3.377 7.05 7.05 0 0 0-4.532.219 2.75 2.75 0 0 0-1.996 2.626 2.535 2.535 0 0 0 1.939 2.553l4.912 1.26q.796.192 1.566.477a4.05 4.05 0 0 1 2.677 3.686 4.03 4.03 0 0 1-2.468 3.836 9 9 0 0 1-7.271.073 5.04 5.04 0 0 1-3.038-4.896h1.05a5.89 5.89 0 0 0 8.968 3.75 2.89 2.89 0 0 0 1.55-2.699 2.5 2.5 0 0 0-1.704-2.48c-1.261-.47-2.602-.72-3.886-1.14a29 29 0 0 1-3.934-1.414c-2.02-.994-2.182-4.896.121-6.14a8.14 8.14 0 0 1 8.015-.09 4.23 4.23 0 0 1 2.028 4.145zM29.063 55.41a1.85 1.85 0 0 1-2.295-.872L22.59 48.76l-.605-.807-4.848 6.592a1.776 1.776 0 0 1-2.181.857l6.245-8.378-5.81-7.57a1.93 1.93 0 0 1 2.302.806l4.329 5.848 4.355-5.825a1.737 1.737 0 0 1 2.165-.808l-2.255 2.991-3.054 3.976a.807.807 0 0 0 0 1.203l5.817 7.764zm26.516-16.037v1.14a5.86 5.86 0 0 0-6.238 6.051v8.887h-1.155V39.445h1.14v3.28c1.397-2.393 3.554-3.28 6.26-3.345zM.002 46.92l.509-2.513c1.397-4.969 7.094-7.037 11.013-3.959 2.294 1.802 2.867 4.355 2.755 7.231H1.35c-.209 5.139 3.498 8.241 8.24 6.658a4.94 4.94 0 0 0 3.127-3.483c.25-.807.665-.945 1.422-.712a6.56 6.56 0 0 1-3.135 4.792 7.595 7.595 0 0 1-8.847-1.131 7.96 7.96 0 0 1-1.987-4.67c0-.286-.095-.552-.162-.808Q0 47.607 0 46.92zm1.365-.347h11.69c-.072-3.725-2.423-6.367-5.558-6.392-3.49-.047-5.987 2.537-6.14 6.375z"/></svg>
-                        </div>
-                        <h3 class="skill-name">Express.js</h3>
-                    </div>
-                    <div class="skill-card">
-                        <div class="skill-icon">
-                           <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 100 100"><path fill="#fff" d="M29.883 84.434c-3.81-2.996-7.873-5.87-10.65-9.914C13.39 67.386 8.891 59.127 5.815 50.447 3.956 44.804 3.32 38.753.923 33.327c-2.507-3.941.43-8.249 4.747-9.501 1.921-.37 5.3-2.182 1.222-.887-3.657 2.684-4.011-2.435-.262-2.759 2.56-.34 3.502-2.435 2.626-4.321-2.746-1.792 6.662-3.76 1.928-6.433-4.932-5.32 6.898-6.345 3.98-.303-.7 4.647 8.266-.851 6.186 4.515 2.113 2.576 7.916.586 7.772 4.2 3.08.212 4.137 2.804 7.028 3.003 2.997 1.353 8.428 2.42 9.448 5.796-2.973 2.353-9.856-4.862-10.187 1.653.898 9.624.669 19.537 4.19 28.7 1.665 5.55 5.702 9.918 9.348 14.24 3.49 4.233 8.215 7.213 13.031 9.721 4.225 1.994 8.78 3.315 13.385 4.144 1.867-1.428 5.164-6.74 8.078-4.5.138 2.517-5.782 5.26-.279 4.982 3.232-.975 5.474 2.5 8.135-.635 2.452 2.905 10.192-1.855 8.447 4.082-2.359 1.522-5.8.602-8.162 2.696-3.896-1.946-6.998 1.741-11.312 1.275-4.79.858-9.662 1.204-14.519 1.212-7.967-.63-16.102-.895-23.682-3.67-4.268-1.24-8.436-3.671-12.188-6.103m6.728 2.915c4.17 1.803 8.246 3.704 12.815 4.276 7.25 1.009 14.735 2.56 22.01 1.145-3.293-1.487-6.697.58-9.977-1.063-3.934.846-8.155-.215-12.155-.739-4.548-2.026-9.456-3.419-13.715-6.048-5.322-1.944 2.752 2.493 4.19 2.852 3.326 1.888-3.659-.968-4.644-1.753-2.786-1.563-3.141-1.237-.276.35.578.338 1.147.693 1.752.98m-7.933-5.606c4.04 1.496-.018-2.84-1.868-2.59-.82-1.422-3.134-2.321-1.502-3.085-2.936 1.019-3.076-3.876-4.455-3.176-3.106-.981-1.209-4.455-4.908-6.588-.338-2.248-3.676-4.198-4.74-7.588-.47-1.736-3.771-6.721-1.743-2.082 1.726 4.466 4.763 8.292 7.291 12.112 1.963 3.637 4.28 7.438 7.855 9.708 1.206 1.156 2.369 2.927 4.07 3.289M17.04 68.965c.142-.61.739 1.32 0 0m16.477 14.572c-1.287-.505.894-.4 0 0m2.192.8c-1 .617-.227-1.105 0 0m2.746 1.145c-2.014-.785 1.307-1.245 0 0m4.705 2.622c-2.542-.443.794-1.174 0 0m-9.034-6.298c-2.623-.018 2.03-1.313 0 0m2.059 1.027c-.734.311-.058-.695 0 0m10.292 6.424c1.654 1.044 9.662 2.288 4.648.428-.84.177-9.297-2.392-4.648-.428M30.137 76.53c-2.568-.769-.16-.696 0 0m4.792 2.793c-2.588-.671 1.247-.87 0 0m4.03 2.47c-2.903-.677 1.79-.674 0 0m-10.771-7.386c1.94 1.489 7.83.19 2.973-.889-2.21-1.178-7.193-1.985-3.797.71zm13.5 8.24c-3.39-.787.81-1.378 0 0m-4.102-3.26c4.748 1.343-3.992-3.003-1.171-.494l.625.282zm8.226 4.754c-4.061-.62 4.496.043 0 0M26.458 71.806c-1.11.07-.176-.837 0 0m26.96 16.602c-1.468 1.125.12-1.513 0 0M34.13 76.505c-1.404-.033-.272-.797 0 0m-7.246-5.224c-3.534-1.138 2.581-.155 0 0m-8.585-5.55c-2.808-2.224-.32-1.236 0 0m22.537 14.303c-.473-.54-.223.118 0 0m14.027 8.607c-.764.312-.045-.823 0 0m-15.269-9.89c-2.201-.32.253-1.061 0 0m-10.45-6.622c-3.076-1.298 1.92-.206 0 0m17.677 10.984c-2.916-.579 2.992-1.185 0 0m-9.195-6.241c3.45.444-4.103-2.347-.756-.25zm11.987 7.37c3.22-1.925 2.159 4.508 5.463.544 3.26-2.38-2.815 2.942 1.202.424 2.906-1.943 7.197.921 9.908 1.855 1.949-.095 3.845 1.686 5.843.602 3.847-1.035-7.523-1.537-4.543-3.375-3.52 1.025-6.12-1.221-7.853-3.476-3.948-.912-8.514-2.93-10.485-6.425-.803-1.312 1.161.185-.694-1.96-2.379-2.116-3.567-4.518-5.164-7.091-1.908-1.018-2.13-4.014-2.324-.1.016-2.47-2.303-4.133-2.869-3.442-.01-2.379 2.481-1.186.737-2.946-.375-2.466-1.611-5.035-1.983-7.818-.578-1.342-.082-4.216-1.97-1.179-.688 3.21-.229-3.944.842-1.585 1.404-2.408-.505-2.125-.583-1.79.915-2.032.579-4.913-.24-3.814.489-2.153.771-7.924-.729-6.901.91-2.252 1.725-10.303-2.223-7.233-1.6.022-4.37.58-5.68 1.232 4.107 2.263-.413.817-2.085.457-.217 2.095-1.873 1.189-3.941 1.21 3.303.409-1.609 3.379-3.504 2.225-2.461 1.176 2.124 4.113.049 5.02.255 1.37-3.77-.494-3.455 2.667-2.39-1.005-.329 3.75.867 2.142 4.064 1.1 2.861 3.607 2.964 5.99-.662 1.387-3.27-3.263-.58-3.048-2.121-3.446-2.347-1.245-4.11.356-.41.116 4.497 2.277 1.418 3.346 2.709.418 2.786 2.788 3.338 4.288 1.627 1.695 1.294-1.873 3.242.165-1.233-1.815-6.53-5.115-2.265-4.056-.023-1.828-.771-3.301.535-3.265 1.294-2.344-1.354 5.777 1.562 2.798.807-.352 1.007-2.345 2.459.189 2.107 2.073.76 3.576-2.213 1.677.532 1.805 3.978 2.45 3.33 5.272.687 2.482 1.647 1.568 2.484 1.424.657 2.411 1.03.638 1.06-.51 3.007.644 2.303 2.422 3.244 3.663 2.072.936-2.966-6.338.591-2.186 3.743 3.378 1.404 4.788-1.955 4.247 2.126-.172 2.812 2.873 5.47 2.767 2.425 1.153 4.066 5.583-.113 3.739-1.449-1.307-6.579-2.92-2.389-.434 3.87 1.792 6.942 2.864 10.674 5.113 2.671 1.907 3.825 4.091 4.837 4.523-2.244 1.072-6.764-.856-3.408-1.447-2.093-.382-4.448-1.44-2.443 1.168 1.705 1.423 6.04 1.273 6.818 1.434-.66 1.452-1.79 1.567.027 1.68-2.027 1.08.65 1.247.837 1.864M45.47 72.54c-1.233-1.29-1.551-3.705-.219-1.603.684.275 2.19 3.946.22 1.603m13.496 8.572c.022.585.769-.05 0 0M43.522 69.378c-.047-1.949.447 1.504 0 0m-1.34-1.804c-1.551-2.997 1.955.848 0 0M25.927 56.355c.448 1.559.91-.242 0 0m12.936 7.012c.56-2.101.657 1.763 0 0m-9.14-6.355c-.643-1.159 1.349 1.088 0 0m7.844 2.515c-1.469-3.292 1.04-1.798.325.539zm-13.525-9.02c-.657-1.08-1.744-4.25-1.394-5.216.317 1.575 3.35 6.78 1.488 2.155-2.058-3.875 2.46 1.259 2.925 2.225.216.962-1.27-.262-.263 1.992-1.837-2.567-1.084 1.419-2.756-1.156m-4.18-2.88c.172-2.512.957 1.721 0 0m1.88.646c.897-1.895 1.521 2.642 0 0m-4.523-3.499c-1.557-1.546-2.682-2.971.073-.96 1.062.042-2.36-3.24.255-1.042 2.75.501 1.358 4.508-.328 2.002m2.376-.062c.48.882.904-.895 0 0m1.462.47c-1.37-2.57 1.662 1.076 0 0m-2.907-2.779c-4.524-4.026 5.686 2.106.74.747zm12.963 7.532c-1.958-1.174-.519-8.264.149-3.415 1.903-.615-.105 2.505 1.315 2.476-.224 1.968-.86 2.676-1.464.94m4.795 2.834c.192-2.137.404 1.46 0 0m-.833-.823c.022 1.075.215-.913 0 0M19.038 41.081c-2.906-4.01 8.447 4.056 1.861 1.017-.688-.18-1.516-.244-1.86-1.017m9.233 4.895c-.276-3.377.614.56 0 0m7.01 4.497c.04 1.272.542-1.924 0 0M19.483 39.55c1.728-.369 7.16 3.034 2.171.973-.554-.614-1.735-.335-2.17-.973m14.834 7.394c.185-3.452 1.031-2.062.006.494zM20.769 38.35c.703-1.032-1.869-4.668.37-1.304.968.77 2.802 1.288 1.183 1.611 2.546 2.247-.621.61-1.553-.307m12.815 7.517c.428 2.304.486-3.933 0 0m-14.285-11.15c.284.717.538-.23 0 0m3.343 1.99c.86-1.805 1.587 2.013 0 0m9.428 5.244c-.009-.693.178 1.009 0 0m-.546-1.209c-1.309-3.228 1.217 1.71 0 0m-.803-2.116c-.22-1.334.746 1.676 0 0m1.307-2.126c-.898-1.583 1.134-6.973 1.361-3.63-.948 2.605-.274 4.063.388.568 1.221-2.75-.264 5.427-1.749 3.062m1.344-8.018c.087.58.392-.48 0 0m-2.244 44.222c-.532-.464.067.296 0 0m4.623 2.339c2.572.66 2.559-.4.234-.715-1.25-1.163-5.194-2.397-1.663-.144.233.592.972.578 1.429.859m-9.13-6.065c1.416 1.057 5.336 2.995 2.018.403 1.118-1.3-2.142-1.992-1.06-2.861-2.751-1.684-2.17-1.534-.243-1.48-3.306-1.479.477-1.368.3-2.125-1.276-.252-6.332-2.248-3.357.163-3.024-1.541-.721.575-1.635.35-3.093-.842 2.754 2.357-.492 1.562 1.775 1.407 4.776 3.602.75 1.488-.53.764 2.881 1.92 3.718 2.5m4.835 2.778c-2.883-2.314 5.88 1.895 0 0M56.207 86.75c-.803.995.076-1.166 0 0m2.544 1.071c1.357-1.314.056 2.094 2.248-.322.024-1.729-.068-2.75-2.52-.65-.675.375-.978 1.969.272.972M18.368 62.46c-2.92-1.63-.417-1.637 0 0m2.717 1.78c-3.6-1.514-1.01-1.673 0 0m15.454 9.32c1.509 1.34 6.93.984 1.833.166-.755-1.117-4.794-.848-1.833-.166m21.245 13.12c-2.25.87 2.323-1.948 0 0m4.83 3.32c-1 .273.015-.626 0 0m.008-.876c-2.492.16 2.571-2.725 0 0M11.687 56.865c-2.192-3.128-1.363-4.533-3.477-7.087-.4-1.952-3.626-6.384-1.668-1.69 1.793 2.747 2.325 6.998 5.145 8.777m50.129 31.393c-1.942-1.332 4.731-3.058 0 0m3.611 1.415c-1.498-.426 2.37-2.035 0 0M17.563 59.002c-1.751-.129.678-1.009 0 0m47.11 29.704c2.294-1.478-.528-1.252-.416.136zM33.54 69.083c-1.211.085-.078-.999 0 0m1.924 1.107c-.94.194-.611-1.236 0 0m32.89 19.516c2.94-2.12-1.781-.406-.617.402zm-1.125-.544c-2.528.89 2.394-2.006 0 0m5.75 3.83c-1.953-.35 1.608-1.077 0 0M19.037 58.274c2.155.482 8.61 5.306 4.802.333-1.951-.577-.781-5.346-2.77-4.502 1.335 2.231 1.098 3.18-1.706 1.774-3.524-1.72-1.98.853-1.292 1.562-.938.213 1.242.815.965.833M9.22 50.52c.386-1.595-3.552-8.778-1.86-3.599.611 1.085.55 3.141 1.86 3.6M27.238 61.63c-1.11-.928-.052-.131 0 0m2.732.636c-3.02-.687-.001-1.69 0 0m23.678 14.926c-1.785-.027-.452-1.155 0 0m1.137.83c-.656.126-.168-.646 0 0m9.385 5.912c-1.127-.085.903-.667 0 0m-50.047-32.16c-2.765-.713 2.582-1 0 0m37.44 23.587c-1.645.415-.028-1.672 0 0m-38.46-25.964c-1.534-.37 1.659-.56 0 0m4.814 2.331c-.509.208-.03-.55 0 0m58.71 36.003c2.133-.432 6.993 1.086 7.778-.565-2.59-.063-8.96-1.828-9.261.42l.567.09zm-57.18-35.617c-1.32-.063.037-1.694 0 0M6.79 43.334c-2.187-.488-.575-3.227 0 0m3.018.76c-2.763-.933.037-1.037 0 0m1.724.847c-.498-.405-.39.51 0 0m10.853 6.96c-1.21-.347.51-.468 0 0m-12-8.871c-3.496-.366-.292-2.438 0 0m-6.188-4.015c-.603.424-.088-1.124 0 0m.92-.695c-.79.17-.15-1.334 0 0m5.085 3.036c2.15-.845-3.916-1.748-.44-.16zM78.26 83.394c-1.75-.39 1.376-1.262 0 0m8.221 4.261c-1.388.215.552-1.631 0 0M10.724 38.69c-1.705.314.226-1.578 0 0m-7.236-4.847c-.389-2.229-.335-6.14 3.382-4.817-4.962.985 3.434 6.167 2.374 2.075 2.087.102 4.082-1.233 2.987.794 4.111-.454 6.961-4.02 10.932-3.52 3.094-.41 6.476-.72 9.809-1.965 2.741-.197 5.38-3.148 3.877-4.897-3.738-.316-7.65.152-11.78.973-4.578.951-8.737 2.76-13.355 3.535-4.502.605.905 1.666-.384 1.903-2.35.815 2.801 1.365-.305 2.224-1.919-.364-3.915-1.023-3.096-3.045-4.312.56-8.102 2.349-4.695 6.737zM13.88 28.55c1.01-3.725 5.416 3.065 1.657.494-.45-.336-1.188-.61-1.657-.494m.196-1.807c.776.61 1.46-1.087 0 0m1.853.03c.132-1.714 4.243.907.678.617zm2.535-1.02c.266.963.926-1.08 0 0m.649-.434c1.54-1.852 8.728-1.182 3.467-.18-1.41-1.062-2.49.626-3.467.18m9.38-1.446c-.235-5.058 4.659 1.798 0 0m2.66-.014c.974-2.55 3.776-1.023.45-.512.073.271-.097 1.316-.45.512M9.674 37.382c-3.086-1.545 2.908-1.78 0 0m2.15.597c-2.215-.44 1.02-1.084 0 0M5.49 33.483c-1.966-.485 1.66-1.276 0 0m85.846 53.705c-1.27.668.048-1.48 0 0m-8.724-5.953c-1.12.15.248-1.704 0 0m11.122 6.528c2.323.007 7.038-.722 1.984-.72-.793.124-4.621.098-1.984.72m-80.02-50.829c1.88-.129 2.942-2.073-.363-1.962-5.121-.53 4.518 1.754-.657 1.1-.696.461.98.99 1.02.862m1.656.838c-.58.641-.196-1.207 0 0m1.964-5.237c-1.129-.27.816-1.011 0 0m-6.252-10.45c3.355-1.14 7.943-2.423 9.526.563-1.611-1.94-.65-3.85.873-1.014 2.153 2.87 3.23-1.305 1.83-2.268 1.596 1.983 3.411 2.92 1.069.126 2.545-3.062-5.097.4-6.834.366-.836.374-8.628 1.987-6.464 2.228m1.967-3.765c1.913-1.444 6.616.86 3.598-1.435-.295-.26-6.61 1.74-3.598 1.435m6.975.288c2.239.058-.966-3.008 1.702-1.619-.438-1.431-3.107-1.7-4.411-2.271-.738 1.308 1.502 3.908 2.709 3.89m-5.753-6.33c-1.357.532.775-1.05 0 0m2.851.682c3.609-.479-.92-1.554-.727-.039zM11.8 8.794c-2.541-3.316 4.778.557 2.196-2.915-2.172-1.73-4.26 1.947-2.197 2.915m32.606 17.563c1.165-2.066-4.811-2.785-.785-.733.37.125.287.875.785.733"/></svg>
-                        </div>
-                        <h3 class="skill-name">Flask</h3>
-                    </div>
-                    <div class="skill-card">
-                        <div class="skill-icon">
-                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 100 100"><path fill="#00546B" d="M92.11 77.066c-5.44-.137-9.657.415-13.194 1.934-1.02.413-2.653.414-2.789 1.726.544.552.612 1.45 1.089 2.209.817 1.38 2.244 3.245 3.536 4.212 1.428 1.104 2.857 2.208 4.353 3.175 2.652 1.657 5.645 2.623 8.23 4.28 1.497.966 2.992 2.21 4.488 3.245.749.552 1.224 1.45 2.177 1.795v-.207c-.477-.622-.613-1.519-1.088-2.21-.68-.69-1.36-1.311-2.04-2.002-1.973-2.692-4.421-5.04-7.074-6.972-2.176-1.52-6.938-3.59-7.821-6.145 0 0-.069-.068-.136-.137 1.496-.138 3.264-.69 4.693-1.105 2.312-.622 4.42-.484 6.8-1.105 1.089-.276 2.177-.621 3.265-.967v-.62c-1.224-1.243-2.108-2.9-3.4-4.074-3.469-3.038-7.278-6.007-11.222-8.492-2.11-1.38-4.83-2.278-7.074-3.452-.816-.414-2.176-.621-2.652-1.312-1.225-1.518-1.905-3.52-2.789-5.315-1.972-3.798-3.877-8.009-5.577-12.013-1.224-2.692-1.972-5.385-3.469-7.87-7.005-11.737-14.622-18.848-26.32-25.82-2.517-1.45-5.51-2.072-8.706-2.83-1.7-.07-3.4-.208-5.1-.278-1.09-.483-2.178-1.794-3.13-2.416C13.284 1.815 3.286-3.57.43 3.541c-1.837 4.487 2.72 8.906 4.284 11.184 1.157 1.588 2.652 3.383 3.469 5.178.476 1.173.611 2.417 1.088 3.66 1.088 3.036 2.108 6.42 3.537 9.25.748 1.45 1.564 2.969 2.516 4.28.544.76 1.496 1.105 1.7 2.348-.951 1.38-1.02 3.452-1.564 5.178-2.449 7.801-1.496 17.466 1.972 23.196 1.088 1.726 3.673 5.524 7.142 4.074 3.06-1.243 2.38-5.178 3.264-8.63.205-.83.069-1.38.476-1.933v.138c.953 1.933 1.904 3.797 2.789 5.73 2.108 3.383 5.78 6.904 8.841 9.252 1.633 1.242 2.925 3.382 4.966 4.142v-.208h-.137c-.408-.621-1.02-.897-1.564-1.38-1.224-1.243-2.585-2.762-3.536-4.143-2.857-3.866-5.374-8.146-7.618-12.565-1.088-2.14-2.04-4.487-2.924-6.627-.409-.83-.409-2.072-1.089-2.485-1.02 1.518-2.516 2.83-3.264 4.694-1.292 2.968-1.428 6.627-1.904 10.424-.273.07-.137 0-.273.14-2.176-.554-2.924-2.832-3.74-4.765-2.041-4.901-2.381-12.772-.613-18.433.477-1.45 2.517-6.006 1.701-7.387-.408-1.312-1.769-2.071-2.517-3.107-.884-1.312-1.836-2.968-2.448-4.418-1.633-3.866-2.449-8.147-4.217-12.013-.816-1.795-2.244-3.659-3.4-5.316-1.293-1.864-2.721-3.176-3.741-5.385-.34-.759-.817-2.002-.272-2.83.136-.553.407-.76.952-.898.884-.76 3.4.207 4.284.621 2.517 1.035 4.625 2.003 6.734 3.452.952.69 1.972 2.003 3.196 2.348h1.429c2.176.483 4.624.138 6.665.759 3.605 1.173 6.87 2.9 9.794 4.764 8.91 5.73 16.255 13.876 21.22 23.61.816 1.588 1.156 3.039 1.904 4.695 1.429 3.383 3.197 6.835 4.625 10.149 1.428 3.244 2.788 6.559 4.829 9.251 1.02 1.45 5.1 2.21 6.937 2.969 1.36.62 3.47 1.174 4.693 1.933 2.312 1.449 4.625 3.107 6.801 4.694 1.089.829 4.489 2.555 4.693 3.935"/><path fill="#00546B" d="M22.737 17.072c-1.156 0-1.972.139-2.788.345v.138h.136c.544 1.105 1.496 1.865 2.176 2.831.544 1.104 1.02 2.21 1.565 3.314.067-.07.135-.138.135-.138.953-.69 1.429-1.795 1.429-3.452-.409-.483-.477-.966-.817-1.45-.407-.69-1.292-1.035-1.836-1.588"/></svg>
-                        </div>
-                        <h3 class="skill-name">MySQL</h3>
-                    </div>
-                    
-                    <div class="skill-card">
-                        <div class="skill-icon">
-                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 100 100"><path fill="#DE4C36" d="M98.114 45.544 54.454 1.886a6.44 6.44 0 0 0-9.108 0l-9.066 9.066 11.5 11.501a7.65 7.65 0 0 1 7.869 1.834 7.66 7.66 0 0 1 1.817 7.916L68.55 43.287c2.682-.923 5.776-.326 7.918 1.82a7.66 7.66 0 0 1 0 10.836 7.662 7.662 0 0 1-12.508-8.335L53.623 37.271v27.202a7.663 7.663 0 0 1 2.026 12.288 7.66 7.66 0 0 1-10.836 0 7.663 7.663 0 0 1 2.508-12.51V36.795a7.6 7.6 0 0 1-2.508-1.672 7.66 7.66 0 0 1-1.651-8.377l-11.338-11.34L1.887 45.344a6.44 6.44 0 0 0 0 9.11l43.661 43.659a6.44 6.44 0 0 0 9.108 0l43.458-43.457a6.444 6.444 0 0 0 0-9.11"/></svg>
-                        </div>
-                        <h3 class="skill-name">Git</h3>
-                    </div>
-                    <div class="skill-card">
-                        <div class="skill-icon">
-                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 100 100"><path fill="#000" d="M98.472 59.902c-.582-1.766-2.105-2.995-4.074-3.29-.929-.14-1.992-.08-3.251.18-2.194.454-3.821.627-5.009.66 4.483-7.59 8.129-16.246 10.227-24.393 3.394-13.175 1.58-19.177-.539-21.892C90.218 3.981 82.036.121 72.166.003c-5.267-.065-9.89.978-12.3 1.728-2.246-.398-4.66-.62-7.193-.66-4.749-.076-8.944.962-12.529 3.095a57 57 0 0 0-8.848-2.227C22.644.514 15.672 1.624 10.57 5.237c-6.175 4.375-9.038 11.975-8.509 22.59.168 3.37 2.048 13.625 5.009 23.35 1.701 5.59 3.515 10.232 5.392 13.798 2.661 5.058 5.51 8.035 8.706 9.105 1.792.599 5.048 1.018 8.472-1.842.434.527 1.013 1.05 1.782 1.537.976.618 2.17 1.122 3.361 1.42 4.296 1.078 8.319.808 11.752-.701.02.612.037 1.197.05 1.702.023.82.046 1.623.076 2.374.203 5.08.548 9.029 1.57 11.792.055.152.13.384.21.63.51 1.564 1.361 4.182 3.529 6.232C54.215 99.35 56.929 100 59.415 100c1.247 0 2.437-.164 3.48-.388 3.72-.8 7.944-2.017 11-6.38 2.889-4.125 4.293-10.337 4.547-20.126l.093-.793.06-.517.68.06.176.012c3.788.173 8.42-.633 11.265-1.958 2.248-1.046 9.452-4.86 7.756-10.008"/><path fill="#336791" d="M91.994 60.903c-11.264 2.33-12.038-1.494-12.038-1.494C91.848 41.713 96.82 19.251 92.53 13.753 80.825-1.243 60.564 5.85 60.226 6.033l-.109.02c-2.225-.463-4.716-.74-7.515-.785-5.096-.084-8.963 1.34-11.896 3.57 0 0-36.145-14.93-34.463 18.78.357 7.17 10.25 54.262 22.05 40.039 4.313-5.202 8.48-9.6 8.48-9.6 2.07 1.38 4.547 2.082 7.145 1.83l.202-.172c-.063.646-.034 1.277.08 2.025-3.04 3.406-2.146 4.004-8.223 5.258-6.149 1.271-2.537 3.533-.178 4.125 2.859.717 9.474 1.732 13.943-4.542l-.178.716c1.19.957 2.027 6.222 1.887 10.996-.14 4.773-.234 8.05.704 10.61.94 2.56 1.874 8.32 9.863 6.604 6.674-1.435 10.134-5.152 10.615-11.353.341-4.407 1.114-3.756 1.163-7.697l.62-1.865c.715-5.976.113-7.904 4.225-7.007l1 .088c3.027.138 6.988-.488 9.313-1.572 5.007-2.33 7.976-6.22 3.04-5.198"/><path fill="#fff" d="M42.821 30.825c-1.015-.142-1.934-.011-2.4.342a.88.88 0 0 0-.364.587c-.058.42.235.884.416 1.123.51.678 1.254 1.143 1.991 1.246q.16.022.319.022c1.229 0 2.347-.96 2.445-1.668.123-.887-1.161-1.479-2.407-1.652m33.627.028c-.097-.696-1.33-.894-2.502-.73-1.17.162-2.303.692-2.209 1.389.076.542 1.052 1.467 2.207 1.467q.147 0 .296-.02c.77-.108 1.337-.599 1.606-.882.409-.431.646-.912.602-1.224"/><path fill="#fff" d="M95.743 60.639c-.43-1.303-1.812-1.721-4.11-1.246-6.818 1.411-9.26.434-10.062-.158 5.3-8.098 9.66-17.886 12.013-27.018 1.114-4.326 1.73-8.343 1.78-11.618.056-3.594-.555-6.235-1.814-7.848-5.076-6.505-12.526-9.993-21.544-10.09-6.2-.069-11.438 1.522-12.453 1.97a31 31 0 0 0-7.008-.903c-4.654-.076-8.677 1.042-12.008 3.32a53.5 53.5 0 0 0-9.758-2.566c-7.905-1.277-14.187-.31-18.67 2.875-5.35 3.8-7.819 10.593-7.34 20.19.16 3.229 1.995 13.161 4.89 22.673 3.811 12.52 7.954 19.607 12.313 21.065.51.17 1.098.29 1.747.29 1.59 0 3.54-.719 5.568-3.164a201 201 0 0 1 7.674-8.707 12.34 12.34 0 0 0 5.52 1.489l.014.151q-.498.594-.974 1.206c-1.334 1.698-1.611 2.052-5.905 2.938-1.222.253-4.466.923-4.513 3.204-.052 2.491 3.835 3.538 4.277 3.648 1.543.388 3.03.579 4.448.579 3.447 0 6.482-1.136 8.906-3.335-.074 8.882.295 17.634 1.358 20.3.872 2.183 3 7.519 9.72 7.518.987 0 2.073-.115 3.267-.372 7.015-1.508 10.06-4.617 11.24-11.47.63-3.664 1.712-12.411 2.22-17.103 1.075.336 2.458.49 3.953.49 3.118 0 6.715-.665 8.972-1.715 2.534-1.18 7.108-4.077 6.279-6.593M79.037 28.933c-.023 1.385-.213 2.643-.414 3.956-.217 1.411-.442 2.87-.498 4.642-.056 1.725.159 3.517.367 5.251.42 3.502.85 7.107-.817 10.664q-.415-.739-.739-1.522c-.207-.504-.657-1.313-1.28-2.433-2.423-4.358-8.099-14.565-5.193-18.73.865-1.24 3.061-2.514 8.574-1.828M72.355 5.467c8.08.179 14.472 3.21 18.997 9.009 3.47 4.447-.351 24.686-11.416 42.145l-.335-.424-.14-.175c2.859-4.735 2.3-9.42 1.802-13.574-.204-1.704-.397-3.314-.348-4.827.05-1.602.262-2.977.466-4.306.252-1.638.507-3.333.437-5.332.052-.21.074-.457.046-.75-.18-1.917-2.362-7.652-6.808-12.842-2.432-2.839-5.98-6.016-10.822-8.159 2.083-.433 4.931-.836 8.12-.765M27.14 66.622c-2.234 2.694-3.777 2.177-4.285 2.008-3.306-1.106-7.143-8.114-10.526-19.227-2.927-9.615-4.637-19.285-4.773-21.996-.427-8.575 1.646-14.551 6.162-17.763 7.349-5.226 19.432-2.098 24.287-.511-.07.069-.142.133-.211.203-7.968 8.069-7.779 21.854-7.759 22.697 0 .325.026.785.064 1.418.137 2.319.392 6.634-.29 11.521-.633 4.541.763 8.986 3.83 12.195q.472.494.991.937a205 205 0 0 0-7.49 8.518m8.514-11.391c-2.472-2.587-3.594-6.184-3.08-9.872.72-5.162.454-9.658.311-12.073-.02-.338-.038-.635-.048-.868 1.164-1.035 6.558-3.933 10.404-3.05 1.755.404 2.825 1.603 3.27 3.664 2.301 10.674.304 15.122-1.3 18.697-.33.737-.643 1.433-.91 2.153l-.207.557c-.523 1.407-1.01 2.716-1.312 3.959-2.628-.008-5.184-1.134-7.128-3.168m.403 14.394c-.767-.192-1.457-.526-1.862-.803.338-.16.94-.377 1.984-.593 5.051-1.042 5.832-1.778 7.535-3.947a33 33 0 0 1 1.447-1.748c.914-1.026 1.331-.852 2.089-.537.614.254 1.212 1.026 1.454 1.875.115.401.244 1.163-.178 1.755-3.558 4.997-8.744 4.933-12.469 3.998m26.437 24.668c-6.18 1.328-8.368-1.834-9.81-5.448-.93-2.334-1.388-12.856-1.063-24.477a1.4 1.4 0 0 0-.06-.444 6 6 0 0 0-.173-.821c-.483-1.691-1.659-3.106-3.07-3.692-.56-.233-1.589-.66-2.825-.343.264-1.09.72-2.32 1.216-3.651l.208-.56c.234-.632.528-1.287.839-1.98 1.679-3.74 3.978-8.863 1.483-20.436-.935-4.335-4.057-6.452-8.789-5.96-2.837.294-5.432 1.442-6.727 2.1q-.416.212-.77.41c.36-4.367 1.726-12.53 6.832-17.694C43 8.046 47.282 6.44 52.5 6.527c10.28.168 16.871 5.458 20.591 9.866 3.206 3.799 4.942 7.625 5.635 9.69-5.21-.532-8.753.499-10.55 3.074-3.907 5.601 2.138 16.473 5.044 21.698.532.957.992 1.785 1.137 2.136.946 2.3 2.171 3.835 3.065 4.955.274.343.54.677.743.967-1.578.457-4.413 1.51-4.154 6.779-.209 2.643-1.69 15.02-2.442 19.392-.994 5.776-3.114 7.928-9.074 9.21m25.794-29.6c-1.613.751-4.313 1.315-6.878 1.436-2.833.133-4.275-.319-4.615-.596-.159-3.283 1.06-3.626 2.35-3.99.202-.056.4-.112.59-.179q.178.146.391.287c2.277 1.507 6.339 1.67 12.073.483l.063-.013c-.774.726-2.097 1.699-3.974 2.572"/></svg>
-                        </div>
-                        <h3 class="skill-name">Postgresql</h3>
-                    </div>
-                    
-                    <div class="skill-card">
-                        <div class="skill-icon">
-                              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 100 100"><path fill="#FFA000" d="m61.405 36.118-10 9.311-9.284-18.733 4.796-10.77c1.212-2.15 3.194-2.177 4.407 0z"/><path fill="#F57F17" d="M51.409 45.425 14 80.22l28.126-53.523z"/><path fill="#FFCA28" d="M72.371 21.877c1.792-1.707 3.636-1.131 4.103 1.293l9.725 56.58-32.257 19.364c-1.13.633-4.13.88-4.13.88s-2.729-.332-3.774-.908L14 80.219z"/><path fill="#FFA000" d="M42.126 26.697 14 80.219 26.535 1.99c.47-2.425 1.844-2.672 3.084-.524z"/></svg>
-                        </div>
-                        <h3 class="skill-name">Firebase</h3>
-                    </div>
-                    <div class="skill-card">
-                        <div class="skill-icon">
-                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 100 100"><path fill="#fff" d="M28.181 41.718c0 1.23.133 2.228.366 2.96.266.732.599 1.53 1.064 2.395.167.266.233.532.233.765 0 .332-.2.665-.632.998l-2.095 1.396c-.3.2-.599.3-.865.3-.332 0-.665-.166-.997-.466a10.3 10.3 0 0 1-1.198-1.563 26 26 0 0 1-1.03-1.962q-3.893 4.59-9.779 4.59c-2.794 0-5.022-.799-6.652-2.395S4.135 45.01 4.135 42.35c0-2.827.998-5.122 3.027-6.851s4.722-2.595 8.148-2.595c1.13 0 2.295.1 3.525.267 1.231.166 2.495.432 3.825.731v-2.428c0-2.527-.532-4.29-1.563-5.321-1.064-1.031-2.86-1.53-5.421-1.53-1.164 0-2.361.133-3.592.432-1.23.3-2.428.666-3.592 1.131a10 10 0 0 1-1.164.433c-.233.066-.4.1-.532.1-.466 0-.699-.333-.699-1.032v-1.63c0-.531.067-.93.233-1.163s.466-.466.931-.699q1.746-.898 4.191-1.497c1.63-.432 3.36-.631 5.188-.631 3.958 0 6.852.898 8.714 2.694 1.83 1.796 2.76 4.523 2.76 8.181v10.776zm-13.503 5.055c1.098 0 2.229-.2 3.426-.598 1.197-.4 2.261-1.131 3.16-2.129.532-.632.93-1.33 1.13-2.128s.333-1.763.333-2.894v-1.397a28 28 0 0 0-3.06-.565 25 25 0 0 0-3.126-.2c-2.229 0-3.858.433-4.956 1.33-1.098.899-1.63 2.163-1.63 3.825 0 1.564.4 2.728 1.23 3.526.8.831 1.963 1.23 3.493 1.23m26.707 3.592c-.599 0-.998-.1-1.264-.332-.266-.2-.499-.665-.698-1.297l-7.816-25.71c-.2-.665-.3-1.097-.3-1.33 0-.532.267-.831.799-.831h3.26c.631 0 1.063.1 1.296.332.266.2.466.666.666 1.297l5.587 22.018 5.188-22.018c.167-.665.366-1.097.632-1.297s.732-.332 1.33-.332h2.661c.632 0 1.065.1 1.33.332.267.2.5.666.633 1.297l5.255 22.284 5.753-22.284c.2-.665.433-1.097.665-1.297.267-.2.699-.332 1.298-.332h3.093c.532 0 .831.266.831.831 0 .166-.033.333-.066.532-.034.2-.1.466-.233.832L63.27 48.769q-.3.998-.699 1.297c-.266.2-.698.333-1.264.333h-2.86c-.632 0-1.064-.1-1.33-.333-.267-.233-.5-.665-.632-1.33L51.33 27.284l-5.122 21.419c-.167.665-.366 1.097-.632 1.33s-.732.332-1.33.332zm42.738.898c-1.73 0-3.46-.2-5.122-.598-1.663-.4-2.96-.832-3.825-1.33-.532-.3-.898-.633-1.03-.932-.134-.3-.2-.632-.2-.931v-1.696c0-.699.266-1.031.765-1.031q.3 0 .598.1c.2.066.5.199.832.332a18 18 0 0 0 3.658 1.164c1.33.266 2.628.4 3.958.4 2.095 0 3.725-.367 4.856-1.098s1.73-1.796 1.73-3.16c0-.931-.3-1.696-.899-2.328-.598-.632-1.73-1.197-3.359-1.73l-4.822-1.496c-2.428-.765-4.224-1.896-5.322-3.393-1.097-1.463-1.663-3.093-1.663-4.822q0-2.096.898-3.692a8.55 8.55 0 0 1 2.395-2.727c.998-.765 2.128-1.33 3.459-1.73S83.757 20 85.22 20c.732 0 1.497.033 2.229.133.765.1 1.463.233 2.162.366.665.166 1.297.332 1.895.532q.899.3 1.397.599c.466.266.798.532.998.831q.3.399.3 1.098v1.563c0 .698-.267 1.064-.766 1.064-.266 0-.698-.133-1.264-.399q-2.843-1.297-6.385-1.297c-1.896 0-3.393.3-4.424.931-1.03.632-1.563 1.597-1.563 2.96 0 .931.333 1.73.998 2.362s1.896 1.264 3.658 1.829l4.723 1.497c2.395.764 4.124 1.829 5.155 3.192s1.53 2.927 1.53 4.657c0 1.43-.3 2.727-.864 3.858-.6 1.13-1.397 2.128-2.428 2.926-1.031.832-2.262 1.43-3.692 1.863-1.497.466-3.06.698-4.756.698"/><path fill="#F90" fill-rule="evenodd" d="M90.409 67.427C79.466 75.51 63.569 79.8 49.899 79.8c-19.157 0-36.418-7.085-49.456-18.858-1.03-.932-.1-2.195 1.131-1.464 14.102 8.182 31.496 13.138 49.49 13.138 12.139 0 25.476-2.528 37.748-7.716 1.83-.832 3.393 1.197 1.597 2.527" clip-rule="evenodd"/><path fill="#F90" fill-rule="evenodd" d="M94.965 62.239c-1.397-1.796-9.246-.865-12.804-.433-1.064.134-1.23-.798-.266-1.496 6.252-4.39 16.53-3.127 17.727-1.663 1.197 1.497-.333 11.774-6.187 16.696-.898.765-1.762.366-1.363-.632 1.33-3.293 4.29-10.71 2.893-12.472" clip-rule="evenodd"/></svg>
-                        </div>
-                        <h3 class="skill-name">AWS</h3>
-                    </div>
-                    
-                </div>
-            </div>
-        </section>
-      
-          <!-- Projects Section -->
-        <section class="projects" data-scroll-section>
-            <div class="projects-content">
-                <h2 class="projects-title" data-scroll-reveal>My Projects</h2>
-                <div class="projects-container">
-                     <div class="project-item">
-                        <div class="project-media-wrapper">
-                            <div class="hackathon-badge">
-                                <span class="hackathon-badge-icon">🏆</span>
-                                <span class="hackathon-badge-text">Hackathon Winning Project</span>
-                            </div>
-                            <div class="project-media">
-                                <div class="invadr-slider">
-                                    <div class="invadr-slides">
-                                        <img src="assets/images/splash.jpeg" alt="Invadr splash" class="invadr-slide">
-                                        <img src="assets/images/admin-dashboard.jpeg" alt="Invadr detector" class="invadr-slide">
-                                        <img src="assets/images/threat-map.jpeg" alt="Invadr threat map" class="invadr-slide">
-                                        <img src="assets/images/user-dashboard.jpeg" alt="Invadr user dashboard" class="invadr-slide">
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="project-info">
-                            <h3 class="project-name">Invadr</h3>
-                            <p class="project-desc">Invadr detects wildlife intrusions using computer vision to identify animals and plants from images. Sightings are auto-geotagged. An admin dashboard shows activity on an interactive map to track movement and spot potential conflict zones near settlements.</p>
-                            <div class="project-tech">
-                                <span class="tech-tag">Python</span>
-                                <span class="tech-tag">ML</span>
-                                <span class="tech-tag">React Native</span>
-                            </div>
-                            <a href="https://github.com/kirthivasanr/Invadr" target="_blank" class="view-code-btn">View Code</a>
-                        </div>
-                    </div>
-                    <div class="project-item">
-                        <div class="project-media">
-                            <video muted loop playsinline class="project-video">
-                                <source src="assets/videos/rightspath.mp4" type="video/mp4">
-                                <img src="assets/images/your-project-fallback.jpg" alt="Your Project Fallback" class="video-fallback">
-                            </video>
-          
-                            
-                        </div>
-                        <div class="project-info">
-                            <h3 class="project-name">RightsPath</h3>
-                            <p class="project-desc">Rightspath bridges the gap between citizens and government services, empowering even low-literacy users with simple, voice-enabled legal and welfare guidance. It supports English, Tamil, and Hindi, using an LLM + RAG backend for accurate, real-time answers.</p>
-                            <div class="project-tech">
-                                <span class="tech-tag">RAG</span>
-                                <span class="tech-tag">LLM</span>
-                                <span class="tech-tag">Flask</span>
-                            </div>
-                            <a href="https://github.com/kirthivasanr/rightspath" target="_blank" class="view-code-btn">View Code</a>
-                        </div>
-                    </div>
-
-
-                    <!-- Project 0: New Upload Placeholder -->
-                    <div class="project-item">
-                        <div class="project-media">
-                  
-                            <video muted loop playsinline class="project-video">
-                                <source src="./assets/videos/MediConnect.mp4" type="video/mp4">
-                                <img src="assets/images/project-placeholder.jpg" alt="New Project Fallback" class="video-fallback">
-                            </video>
-                        </div>
-                        <div class="project-info">
-                            <h3 class="project-name">MediConnect</h3>
-                            <p class="project-desc">AI-powered telemedicine app where users can type or speak their symptoms, get an instant health check with risk level, find nearby doctors, and book appointments. Built in 24hrs for VIT Hackathon.</p>
-                            <div class="project-tech">
-                                <span class="tech-tag">HTML</span>
-                                <span class="tech-tag">TailWindCSS</span>
-                                <span class="tech-tag">JavaScript</span>
-                            </div>
-                            <a href="https://github.com/kirthivasanr/VIT-hack-mediconnect" target="_blank" class="view-code-btn">View Code</a>
-                        </div>
-                    </div>
-
-                      <!-- Project 1: Smart Notes AI -->
-                    <div class="project-item">                       
-                         <div class="project-media">
-                            <!-- Free Hosting Solution - Local Videos -->
-                            <video muted loop playsinline class="project-video">
-                                <source src="assets/videos/smart-notes-demo.mp4" type="video/mp4">
-                                <img src="assets/images/project1-fallback.jpg" alt="Smart Notes AI Fallback" class="video-fallback">
-                            </video>
-                        </div>
-                        <div class="project-info">
-                            <h3 class="project-name">Smart Notes AI</h3>
-                            <p class="project-desc">Smart Notes AI is an AI-powered web app that converts class notes into summaries, MCQs, key questions, and video suggestions.</p>                            <div class="project-tech">
-                                <span class="tech-tag">HTML</span>
-                                <span class="tech-tag">TailWindCSS</span>
-                                <span class="tech-tag">JavaScript</span>
-                                <span class="tech-tag">Firebase</span>
-                            </div>
-                            <a href="https://github.com/kirthivasanr/Smart-Notes-AI" target="_blank" class="view-code-btn">View Code</a>
-                        </div>
-                    </div>
-                    
-                    <!-- Project 2: Recipe Generator using AI -->
-                    <div class="project-item">
-                        <div class="project-media">
-                            <video muted loop playsinline class="project-video">
-                                <source src="assets/videos/recipe-demo.mp4" type="video/mp4">
-                                <img src="assets/images/project2-fallback.jpg" alt="Recipe Generator Fallback" class="video-fallback">
-                            </video>
-                        </div>
-                        <div class="project-info">
-                            <h3 class="project-name">Recipe Generator using AI</h3>
-                            <p class="project-desc">A recipe generator using AI, which can generate receipes based on the ingredients provided by the user</p>                           
-                             <div class="project-tech">
-                                <span class="tech-tag">Flask</span>
-                                <span class="tech-tag">API</span>
-                                <span class="tech-tag">javascript</span>
-                            </div>
-                            <a href="https://github.com/kirthivasanr/Recipe-Gen" target="_blank" class="view-code-btn">View Code</a>
-                        </div>
-                    </div>
-                    
-                    
-                    <div class="project-item">
-                        <div class="project-media">
-                            <video muted loop playsinline class="project-video">
-                                <source src="assets/videos/Offline.mp4" type="video/mp4">
-                                <img src="assets/images/project3-fallback.jpg" alt="Offline Detection Fallback" class="video-fallback">
-                            </video>
-                        </div>
-                        <div class="project-info">
-                            <h3 class="project-name">Offline Malpractice Detection</h3>
-                            <p class="project-desc">A real-time monitoring tool that detects suspicious student behavior during exams using computer vision.</p>                            
-                            <div class="project-tech">
-                                <span class="tech-tag">python</span>
-                                <span class="tech-tag">OpenCv</span>
-                                <span class="tech-tag">Mediapipe</span>
-                                <span class="tech-tag">Tkinter</span>
-                            </div>
-                            <a href="https://github.com/kirthivasanr/Offline-Malpractice-Detection-" target="_blank" rel="noopener noreferrer" class="view-code-btn">View Code</a>
-                        </div>
-                    </div>
-                    
-          
-                    <div class="project-item">
-                        <div class="project-media">
-                           
-                            <img src="assets/images/library.png" alt="dashboard image" class="project-image"> 
-                            
-                    
-                            <div class="media-placeholder">
-                                <span>Add video or screenshot here</span>
-                            </div>
-                        </div>
-                        <div class="project-info">
-                            <h3 class="project-name">Digital Library Management</h3>
-                            <p class="project-desc">Digital library website built with PhP and Mysql, Which provides a user-friendly interface for managing books, authors, and categories for both the teacher and student.</p>                            
-                            <div class="project-tech">
-                                <span class="tech-tag">PhP</span>
-                                <span class="tech-tag">Mysql</span>
-                                <span class="tech-tag">CSS</span>
-                            </div>
-                            <a href="https://github.com/kirthivasanr/Digital-Library-Website" target="_blank" class="view-code-btn">View Code</a>
-                        </div>
-                    </div>
-  
-                    <div class="project-item">
-                        <div class="project-media">
-                            
-                             <img src="assets/images/tin-dog.jpeg" alt="Portfolio Website Screenshot" class="project-image"> 
-                            
-                        </div>
-                        <div class="project-info">
-                            <h3 class="project-name">Tin-Dog</h3>
-                            <p class="project-desc">A modern dating website for dogs (just for fun) with a simple and intuitive interface and smooth animations. Features responsive design and interactive elements.</p>                            
-                            <div class="project-tech">
-                                <span class="tech-tag">HTML5</span>
-                                <span class="tech-tag">CSS3</span>
-                                <span class="tech-tag">BootStrap</span>
-                            </div>
-                            <a href="https://github.com/kirthivasanr/Tin-Dog-Website" target="_blank" class="view-code-btn">View Code</a>
-                        </div>
-                    </div>
-                    
-             
-                    <div class="project-item">
-                        <div class="project-media">
-                            
-                            <img src="assets/images/detector.jpg" alt="ultrasonic sensor" class="project-image">
-                        </div>
-                        <div class="project-info">
-                            <h3 class="project-name">Obstacle Detector</h3>
-                            <p class="project-desc">A real-time Obstacle detector using Ultra sonic sensor and Arduino, Indicates the person with strong buzzer and Led indication. A prototype.</p>                            
-                            <div class="project-tech">
-                                <span class="tech-tag">Arduino</span>
-                                <span class="tech-tag">C++</span>
-                            </div>
-                            <a href="#" target="_blank" rel="noopener noreferrer" class="view-code-btn">View Code</a>
-                        </div>
-                    </div>
-                    
-                </div>
-            </div>
-        </section>
-        
-        <!-- Experience Section -->
-        <section class="experience" data-scroll-section>
-            <div class="experience-content">
-                <h2 class="experience-title" data-scroll-reveal>My Experience</h2>                
-                <div class="timeline">
-                    <!-- Timeline Line -->
-                    <div class="timeline-line"></div>
-                    
-                    <!-- Experience Item 1 -->
-                    <div class="timeline-item">
-                        <div class="timeline-date">
-                            <span class="year">2025</span>
-                        </div>
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content">
-                            <div class="experience-card">
-                                <h3 class="job-title">Full Stack Developer(Intern)</h3>
-                                <h4 class="company">Shikshak</h4>
-                                <p class="job-description">Contributed to the development of VISE, a platform designed to connect startups with potential investors and funding opportunities.(June - July)</p>
-                                <div class="experience-skills">
-                                    <span class="skill-tag">React</span>
-                                    <span class="skill-tag">Node.js</span>
-                                    <span class="skill-tag">Express.js</span>
-                                    <span class="skill-tag">Sqllite</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <!-- Experience Item 2 -->
-                    <div class="timeline-item">
-                        <div class="timeline-date">
-                            <span class="year">2024</span>
-                        </div>
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content">
-                            <div class="experience-card">
-                                <h3 class="job-title">IoT Intern</h3>
-                                <h4 class="company">NSIC</h4>
-                                <p class="job-description">Gained hands-on experience in IoT application development, working with Raspberry Pi, Arduino, and various sensors to design and implement innovative projects.(Dec)</p>
-                                <div class="experience-skills">
-                                    <span class="skill-tag">Raspberry Pi</span>
-                                    <span class="skill-tag">Arduino</span>
-                                    <span class="skill-tag">IoT</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                 </div>
-                
-            </div>
-        </section>
-        
-        <!-- Certifications Section -->
-        <section class="certifications" data-scroll-section>
-            <div class="certifications-content">
-                <h2 class="certifications-title" data-scroll-reveal>My Certifications</h2>
-                <div class="certifications-slider">
-                    <div class="slider-container">
-                        <div class="slider-track">
-
-                            <div class="certification-slide">
-                                <div class="certification-image">
-                                    <img src="./assets/certificates/Coursera.jpeg" alt="Your Certification" />
-                                    <div class="certification-overlay">
-                                        <h3>Machine Learning with IBM</h3>
-                                        <p class="issuer">IBM (coursera)</p>
-                                        <p class="date">2025</p>
-                                        <div class="certification-skills">
-                                            <span class="cert-skill">Machine Learning</span>
-                                            <span class="cert-skill">AI</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-  
-                            
-                            <!-- Certification Slide 1 -->
-                            <div class="certification-slide">
-                                <div class="certification-image">
-                                    <img src="./assets/certificates/hackerrank.png" alt="Python basic" />
-                                    <div class="certification-overlay">
-                                        <h3>Python Basic Certification</h3>
-                                        <p class="issuer">HackerRank</p>
-                                        <p class="date">2024</p>
-                                        <div class="certification-skills">
-                                            <span class="cert-skill">Python</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            
-                            <!-- Certification Slide 2 -->
-                            <div class="certification-slide">
-                                <div class="certification-image">
-                                    <img src="./assets/certificates/K Hacks.jpeg" alt="" />
-                                    <div class="certification-overlay">
-                                        <h3>K Hack's Hackathon</h3>
-                                        <p class="issuer">Unstop</p>
-                                        <p class="date">2024</p>
-                                        <div class="certification-skills">
-                                            <span class="cert-skill">Hackathon</span>
-                                            <span class="cert-skill">Problem Solving</span>
-                                            <span class="cert-skill">Teamwork</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            
-                            <!-- Certification Slide 3 -->
-                            <div class="certification-slide">
-                                <div class="certification-image">
-                                    <img src="./assets/certificates/python intro.jpg" alt="Intro to python" />
-                                    <div class="certification-overlay">
-                                        <h3>Intro to Python</h3>
-                                        <p class="issuer">Le Wagon</p>
-                                        <p class="date">2024</p>
-                                        <div class="certification-skills">
-                                            <span class="cert-skill">Python</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            
-                            <!-- Certification Slide 4 -->
-                            <div class="certification-slide">
-                                <div class="certification-image">
-                                    <img src="./assets/certificates/comp.jpeg" alt="Inter Club winner" />
-                                    <div class="certification-overlay">
-                                        <h3>Inter club event Winner</h3>
-                                        <p class="issuer">SRM</p>
-                                        <p class="date">2024</p>
-                                        <div class="certification-skills">
-                                            <span class="cert-skill">Problem Solving</span>
-                                            <span class="cert-skill">Teamwork</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            
-                            <!-- Certification Slide 5 -->
-                            <div class="certification-slide">
-                                <div class="certification-image">
-                                    <img src="./assets/certificates/git.jpg" alt="Git and Github" />
-                                    <div class="certification-overlay">
-                                        <h3>Git and Github</h3>
-                                        <p class="issuer">Le Wagon</p>
-                                        <p class="date">2024</p>
-                                        <div class="certification-skills">
-                                            <span class="cert-skill">Git</span>
-                                            <span class="cert-skill">Version Control</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            
-                            <!-- Certification Slide 6 (Placeholder) -->
-                            <div class="certification-slide">
-                                <div class="certification-image">
-                                    <img src="./assets/certificates/certhack.jpg" alt="Vit Hackathon" />
-                                    <div class="certification-overlay">
-                                        <h3>Vit Hackathon- Participation certificate</h3>
-                                        <p class="issuer">VIT</p>
-                                        <p class="date">2025</p>
-                                        <div class="certification-skills">
-                                            <span class="cert-skill">Web Development</span>
-                                            <span class="cert-skill">Teamwork</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        
-                        <!-- Navigation Buttons -->
-                        <button class="slider-btn slider-prev" aria-label="Previous certification">
-                            <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/>
-                            </svg>
-                        </button>
-                        <button class="slider-btn slider-next" aria-label="Next certification">
-                            <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/>
-                            </svg>
-                        </button>
-                    </div>
-                    
-                    <!-- Dots Indicator -->
-                    <div class="slider-dots">
-                        <button class="slider-dot active" data-slide="0" aria-label="Go to certification 1"></button>
-                        <button class="slider-dot" data-slide="1" aria-label="Go to certification 2"></button>
-                        <button class="slider-dot" data-slide="2" aria-label="Go to certification 3"></button>
-                        <button class="slider-dot" data-slide="3" aria-label="Go to certification 4"></button>
-                        <button class="slider-dot" data-slide="4" aria-label="Go to certification 5"></button>
-                        <button class="slider-dot" data-slide="5" aria-label="Go to certification 6"></button>
-                        <button class="slider-dot" data-slide="6" aria-label="Go to certification 7"></button>
-                    </div>
-                </div>
-            </div>
-        </section>
-        
-        <!-- Contact Section -->
-        <section class="contact" data-scroll-section>
-            <div class="contact-content">
-                <h2 class="contact-title" data-scroll-reveal>Let's Connect</h2>
-                <div class="social-icons-row">
-                    <!-- LinkedIn -->
-                    <a href="https://www.linkedin.com/in/kirthivasan-m-r-2b7a6932a/" target="_blank" rel="noopener noreferrer" class="social-icon-link linkedin" aria-label="LinkedIn">
-                        <svg viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.761 0 5-2.239 5-5v-14c0-2.761-2.239-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
-                        </svg>
-                        <span class="social-tooltip">LinkedIn</span>
-                    </a>
-
-                    <!-- GitHub -->
-                    <a href="https://github.com/kirthivasanr" target="_blank" rel="noopener noreferrer" class="social-icon-link github" aria-label="GitHub">
-                        <svg viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-                        </svg>
-                        <span class="social-tooltip">GitHub</span>
-                    </a>
-
-                    <!-- Email -->
-                    <a href="mailto:kirthivasan09@gmail.com" rel="noopener noreferrer" class="social-icon-link email" aria-label="Email">
-                        <svg viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M0 3v18h24v-18h-24zm21.518 2l-9.518 7.713-9.518-7.713h19.036zm-19.518 14v-11.817l10 8.104 10-8.104v11.817h-20z"/>
-                        </svg>
-                        <span class="social-tooltip">Email</span>
-                    </a>
-
-                    <!-- Instagram -->
-                    <a href="https://www.instagram.com/kirthivasan.__/" target="_blank" rel="noopener noreferrer" class="social-icon-link instagram" aria-label="Instagram">
-                        <svg viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
-                        </svg>
-                        <span class="social-tooltip">Instagram</span>
-                    </a>
-                </div>
-            </div>        
-        </section>
-        
-    </div>
-    <script src="script.js"></script>
-</body>
-</html>
+  </div>
+</section>
+<section class="sakura-profile" id="profile" aria-labelledby="profile-title">
+  <img class="profile-tree" src="assets/sumi/tree.webp" alt="" loading="lazy">
+  <img class="profile-figure" src="assets/illustrations/profile/character-open.webp" alt="" loading="lazy">
+  <canvas class="profile-petals" aria-hidden="true"></canvas>
+  <div class="reading-width"><div class="profile-copy"><p class="eyebrow"><i></i> Kirthivasan M R · Profile</p>
+    <h2 id="profile-title">Between circuits<br>and code<span class="ink-stop">.</span></h2>
+    <p>I study Electronics and Communication Engineering at SRM in Chennai. A sensor on a breadboard got me thinking about the same things I now look for in software, from a clear input to a reliable response.</p>
+    <div class="metrics"><div><strong>02</strong><span>Internships</span></div><div><strong>06</strong><span>Project stories</span></div></div>
+    <p>At Shikshak I worked on a platform for startups and investors. At NSIC I built sensor prototypes with Arduino and Raspberry Pi.</p>
+    <a class="ticket" href="en/profile/"><span>My profile</span><span class="ticket-end" aria-hidden="true"><svg class="icon i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 18 6M6 6h12v12"/></svg></span><span class="ticket-wipe" aria-hidden="true"><span>My profile</span><span class="ticket-end"><svg class="icon i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 18 6M6 6h12v12"/></svg></span></span></a>
+  </div></div>
+</section></main>
+<section class="conversation" aria-labelledby="conversation-title">
+  <div class="lake-landscape" aria-hidden="true"><canvas class="lake-shimmer" data-image="assets/sumi/night-lake.webp"></canvas></div>
+  <div class="shell conversation-copy"><p class="eyebrow"><i></i> Contact</p><h2 id="conversation-title">It starts with<br>a conversation.</h2>
+  <p>A project you have in mind, a question about my work, or just a first thought. I read and answer every message myself.</p>
+  <a class="ticket ticket-light" href="en/contact/"><span>Let&#39;s talk</span><span class="ticket-end" aria-hidden="true"><svg class="icon i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 18 6M6 6h12v12"/></svg></span><span class="ticket-wipe" aria-hidden="true"><span>Let&#39;s talk</span><span class="ticket-end"><svg class="icon i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 18 6M6 6h12v12"/></svg></span></span></a></div>
+</section>
+<footer><div class="shell">
+  <div class="foot-grid"><div class="foot-identity"><a class="brand" href="en/"><img src="assets/seal.svg" width="32" height="34" alt=""><span>Kirthivasan M R</span></a>
+    <a class="foot-email" href="mailto:kirthivasan09@gmail.com">kirthivasan09@gmail.com</a><div class="socials"><a href="https://github.com/kirthivasanr" target="_blank" rel="noopener noreferrer" aria-label="GitHub (opens in a new tab)"><svg class="icon i-github" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 20c-3 .9-3-1.4-4.2-1.8m10 3v-3.4c0-.9-.3-1.6-.8-2 3-.4 5.7-1.5 5.7-6.3 0-1.4-.5-2.4-1.3-3.2.2-.6.6-1.8-.1-3.2 0 0-1.1-.3-3.5 1.2a12 12 0 0 0-6.4 0C6 2.8 5 3.1 5 3.1c-.7 1.5-.3 2.7-.1 3.2-1 .9-1.4 2-1.4 3.2 0 4.8 2.8 5.9 5.7 6.3-.5.5-.8 1.2-.8 2.1v3.3"/></svg></a><a href="https://www.linkedin.com/in/kirthivasan-m-r-2b7a6932a/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)"><svg class="icon i-linkedin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7.5 10v7M7.5 7v.1M11 17v-7m0 3c0-3.8 5-4.2 5 0v4"/></svg></a><a href="https://www.instagram.com/kirthivasan.__/" target="_blank" rel="noopener noreferrer" aria-label="Instagram (opens in a new tab)"><svg class="icon i-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.6" r=".7"/></svg></a></div></div>
+    <div><p class="small-label">Pages</p><a href="en/portfolio/">Work</a><a href="en/profile/">Profile</a><a href="en/skills/">Skills</a><a href="en/contact/">Contact</a></div>
+    <div><p class="small-label">Skills</p><a href="en/skills/backend-engineering/">Backend engineering</a><a href="en/skills/computer-vision/">Computer vision</a><a href="en/skills/interface-development/">Interface development</a><a href="en/skills/embedded-systems/">Embedded systems</a></div>
+  </div>
+  <div class="foot-bottom"><span>© 2026 Kirthivasan M R</span><div><a href="en/terms-conditions/">Terms of use</a><a href="en/privacy/">Privacy</a><button class="cookie-open" type="button">Cookie settings</button></div><span>Designed &amp; developed by Kirthivasan M R</span></div>
+</div></footer>
+<dialog id="consent" aria-labelledby="consent-title"><form method="dialog"><div class="dialog-top"><p class="eyebrow"><i></i> Privacy</p><button type="submit" aria-label="Close cookie settings"><svg class="icon i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 5 14 14m0-14L5 19"/></svg></button></div><h2 id="consent-title">Cookie settings</h2>
+<p>Choose what this portfolio can remember on this device.</p>
+<label class="preference"><span><strong>Necessary</strong><small>Remembers your privacy choices.</small></span><input type="checkbox" checked disabled></label>
+<label class="preference"><span><strong>Analytics</strong><small>Allow anonymous visit counts if analytics are enabled.</small></span><input type="checkbox" id="analytics-choice"></label>
+<div class="form-buttons"><button type="button" class="button" id="save-consent">Save choices</button><button type="button" class="text-link" id="necessary-only">Necessary only</button></div></form></dialog>
+<noscript><p class="no-script">Optional analytics are off. <a href="en/privacy/">Privacy</a></p></noscript>
+</body></html>
