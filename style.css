@@ -65,7 +65,7 @@ body[data-page=home] .site-header { position: absolute; inset: 0 0 auto; }
 .sumi-hero { --near-x: 0px; --near-y: 0px; --mid-x: 0px; --mid-y: 0px; --type-x: 0px; --type-y: 0px; position: relative; isolation: isolate; overflow: hidden; height: 100svh; min-height: 740px; max-height: 1450px; background: #d7d8d2; }
 .hero-sky,.hero-mist,.hero-air,.hero-ridge,.hero-maple,.monogram,.skill-bough { position: absolute; pointer-events: none; }
 .hero-sky { inset: 0; background: url("assets/sumi/fibers.png"),radial-gradient(ellipse at 45% 20%,#e3e3dd 0%,transparent 72%),linear-gradient(#c7c8c4,#c6c7c1 70%,#bdbeb9); }
-.monogram { top: 9%; left: 50%; transform: translate3d(calc(-50% + var(--type-x)),var(--type-y),0); font-size: min(24.3vw,39vh); font-weight: 500; line-height: 1; letter-spacing: -.091em; white-space: nowrap; color: #171815; }
+.monogram { top: 7%; left: 46%; transform: translate3d(calc(-50% + var(--type-x)),var(--type-y),0); font-size: min(23vw,35vh); font-weight: 500; line-height: 1; letter-spacing: -.091em; white-space: nowrap; color: #171815; }
 .monogram span { letter-spacing: -.065em; }
 .hero-ridge { top: 22%; left: -1.8%; width: 103.6%; max-width: none; height: 48%; transform: translate3d(var(--mid-x),var(--mid-y),0); }
 .hero-mist { inset: 57% 0 0; background: linear-gradient(0deg,#d8d9d3 4%,#d8d9d3a6 68%,transparent); }
@@ -294,7 +294,7 @@ dialog::backdrop { background: #121412aa; }dialog h2 { font-size: 37px; margin: 
   .mobile-menu nav { position: absolute; top: 100%; left: 0; right: 0; background: var(--base) url("assets/sumi/fibers.png"); padding: 10px var(--gutter) 22px; border-block: 1px solid var(--line); box-shadow: 0 12px 16px #14141412; }
   .mobile-menu nav a { min-height: 50px; border-bottom: 1px solid var(--line); display: flex; align-items: center; justify-content: space-between; font-size: 24px; letter-spacing: -.04em; }
   .sumi-hero { --branch-top: clamp(200px,39svh,370px); display: flex; flex-direction: column; justify-content: flex-end; height: auto; min-height: 100svh; max-height: none; padding-top: calc(var(--branch-top) + 205px); }
-  .monogram { top: 13%; font-size: 30vw; letter-spacing: -.09em; }
+  .monogram { top: 13%; left: 50%; font-size: 30vw; letter-spacing: -.09em; }
   .hero-ridge { top: 22%; left: -13%; width: 122%; height: 32%; }
   .hero-maple { right: -5%; width: 19%; top: 9.5%; }
   .hero-mist { inset: 44% 0 0; }
